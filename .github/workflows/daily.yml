@@ -1,0 +1,89 @@
+name: Daily jobs
+on:
+  schedule:
+    - cron: "17 5 * * *"      # every day, 10:17 Pakistan time
+  workflow_dispatch:          # "Run workflow" button for a manual refresh
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/**", "config/**"]
+permissions:
+  contents: write
+concurrency: daily-jobs
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+
+      - name: Set up the collector (first run only)
+        run: |
+          git config user.name "joblume-bot"
+          git config user.email "joblume-bot@users.noreply.github.com"
+          python scripts/vendor_upstream.py
+          git add scripts/scraper.py scripts/geolocation.py UPSTREAM_LICENSE data/*.json
+          git commit -qm "Add the open-source collector at a fixed version" && git push -q || echo "already set up"
+
+      - name: Company lists and place names
+        # Adds companies found by the open job-board-aggregator project to our own lists.
+        # Only adds, never removes, so our lists keep working even if that project stops.
+        run: |
+          mkdir -p data/dead_slugs
+          git clone -q --depth 1 https://github.com/Feashliaa/job-board-aggregator.git upstream || true
+          if [ -d upstream/data ]; then
+            [ -f data/locations.json ] || cp upstream/data/locations.json data/ || true
+            python3 - <<'PY'
+          import json, os
+          for f in os.listdir("upstream/data"):
+              if not (f.endswith("_companies.json") or f.endswith("_companies_clean.json") or f == "join_company_ids.json"):
+                  continue
+              mine, theirs = f"data/{f}", f"upstream/data/{f}"
+              try:
+                  new = json.load(open(theirs))
+              except Exception:
+                  continue
+              if not os.path.exists(mine):
+                  json.dump(new, open(mine, "w"), indent=0)
+                  print(f, "added", len(new))
+                  continue
+              old = json.load(open(mine))
+              if isinstance(new, list) and isinstance(old, list) and all(isinstance(x, str) for x in new[:50]):
+                  merged = sorted(set(old) | {x for x in new if isinstance(x, str)})
+                  json.dump(merged, open(mine, "w"), indent=0)
+                  print(f, len(old), "->", len(merged))
+          PY
+            rm -rf upstream
+          fi
+          git add data/*.json && git commit -qm "Company lists $(date -u +%F)" && git push -q || echo "lists unchanged"
+
+      - name: Get yesterday's files (safety net for any source that fails today)
+        run: |
+          base="https://raw.githubusercontent.com/${{ github.repository }}/feed"
+          mkdir -p prev/shards
+          curl -fsSL "$base/manifest.json" -o prev/manifest.json || rm -f prev/manifest.json
+          curl -fsSL "$base/seen.json.gz" -o prev/seen.json.gz || true
+          if [ -f prev/manifest.json ]; then
+            for f in $(jq -r '.shards[].file' prev/manifest.json); do curl -fsSL "$base/$f" -o "prev/$f" || true; done
+          fi
+
+      - name: Collect jobs from every source
+        run: cd scripts && python joblume_run.py
+
+      - name: Build the files Joblume downloads
+        run: python scripts/joblume_build.py
+
+      - name: Remember companies that closed their job boards
+        run: |
+          git add data/dead_slugs
+          git commit -qm "Closed company boards $(date -u +%F)" && git pull -q --rebase && git push -q || echo "nothing to save"
+
+      - name: Publish today's files to the feed branch
+        run: |
+          cd dist
+          git init -q -b feed
+          git add -A
+          git -c user.name=joblume-bot -c user.email=joblume-bot@users.noreply.github.com commit -qm "Jobs $(date -u +%F)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" feed

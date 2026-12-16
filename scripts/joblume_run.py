@@ -233,7 +233,17 @@ def main():
     orig_workable = up.fetch_workable_jobs
 
     def workable_and_boards():
-        a1, j1 = orig_workable()
+        # The Workable feed is one very large download that sometimes drops part-way: try up to 3 times.
+        a1, j1 = {}, []
+        for attempt in range(3):
+            try:
+                a1, j1 = orig_workable()
+            except Exception as e:  # noqa: BLE001
+                print(f"  Workable attempt {attempt + 1} failed: {e}")
+            if j1:
+                break
+            print(f"  Workable returned no jobs (attempt {attempt + 1} of 3); retrying in 30s")
+            time.sleep(30)
         import jl_boards
         a2, j2 = jl_boards.fetch_all()
         return {**a1, **a2}, j1 + j2

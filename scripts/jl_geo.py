@@ -30,12 +30,15 @@ EXTRA_COUNTRIES = {
     "great britain": "GB", "britain": "GB", "deutschland": "DE", "the netherlands": "NL", "holland": "NL",
     "uae": "AE", "u.a.e.": "AE", "ksa": "SA", "south korea": "KR", "korea": "KR", "czechia": "CZ",
     "türkiye": "TR", "turkiye": "TR",
+    "nederland": "NL", "españa": "ES", "espana": "ES", "österreich": "AT", "osterreich": "AT", "schweiz": "CH",
+    "suisse": "CH", "italia": "IT", "polska": "PL", "belgië": "BE", "belgique": "BE", "sverige": "SE", "danmark": "DK",
+    "norge": "NO", "suomi": "FI", "brasil": "BR", "méxico": "MX", "česko": "CZ", "magyarország": "HU",
     "new south wales": "AU", "nsw": "AU", "queensland": "AU", "western australia": "AU", "south australia": "AU",
     "tasmania": "AU", "victoria, australia": "AU", "new zealand": "NZ",
 }
 REGION_WORDS = {
     "emea": "EU*", "europe": "EU*", "eu": "EU*", "european union": "EU*", "latam": "LATAM*",
-    "latin america": "LATAM*", "apac": "APAC*", "asia pacific": "APAC*", "north america": "NA*",
+    "latin america": "LATAM*", "south america": "LATAM*", "central america": "LATAM*", "apac": "APAC*", "asia pacific": "APAC*", "north america": "NA*",
     "americas": "NA*", "worldwide": "", "global": "", "anywhere": "",
 }
 
@@ -116,10 +119,27 @@ def resolve(location):
     if cc == "US" and admin:
         admin = admin.upper() if len(admin) == 2 else g.US_STATES.get(admin.lower(), admin)[:2].upper()
 
+    # 1b. when the parser says US without a state, but the text names another country or a region
+    #     first ('Latin America / Brazil / Mexico'), believe the text
+    if cc == "US" and not admin:
+        t = low.replace("(", " ").replace(")", " ")
+        cm, rm = _COUNTRY_RE.search(t), _REGION_RE.search(t)
+        firsts = [x for x in (cm, rm) if x]
+        if firsts:
+            f = min(firsts, key=lambda x: (x.start(), x is cm))
+            word = f.group(1)
+            if f is rm and REGION_WORDS[word]:
+                cc = REGION_WORDS[word]
+            elif f is cm and _aliases[word] != "US" and not re.search(r"\bnew mexico\b", t):
+                cc = _aliases[word]
+
     # 2. explicit country words anywhere in the text ('Remote - US', 'Toronto, Canada')
     if not cc:
-        m = _COUNTRY_RE.search(low.replace("(", " ").replace(")", " "))
-        if m:
+        t = low.replace("(", " ").replace(")", " ")
+        m, r = _COUNTRY_RE.search(t), _REGION_RE.search(t)
+        if r and REGION_WORDS[r.group(1)] and (not m or r.start() <= m.start()):
+            cc = REGION_WORDS[r.group(1)]      # 'Latin America / Brazil' -> LATAM, not 'America'
+        elif m:
             cc = _aliases[m.group(1)]
     # 3. US state code ('Austin, TX') / Canadian province
     if not cc:

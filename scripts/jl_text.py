@@ -114,7 +114,14 @@ def extract_salary(text):
             hi = _amount(m.group("hi"), m.group("hik")) if m.group("hi") else None
         except ValueError:
             continue
-        iv = _interval(m.group("tail") or "", max(lo, hi or 0))
+        tail = m.group("tail") or ""
+        explicit = re.search(r"hour|/\s*hr|\bhr\b|hourly|\bday\b|daily|week|month|/\s*mo\b|year|annual|/\s*yr|\bpa\b|per annum|salary|base", tail.lower())
+        top = max(lo, hi or 0)
+        if not explicit and top < 1000 and not m.group("lok"):   # "$600 stipend", "$500 for your home office"
+            continue
+        iv = _interval(tail, top)
+        if iv == "hour" and top > 300:
+            continue
         annual_lo = lo * INTERVAL_MULT[iv]
         if not 15_000 <= annual_lo <= 1_500_000:   # not pay: a bonus, a fee, a fund size
             continue
@@ -247,13 +254,27 @@ def _skill_table():
     return _SKILLS
 
 
+# Sentences about benefits, equal opportunity and legal notices are left out, so "dental insurance",
+# "legally authorized" or "privacy notice" are never read as skills the job asks for.
+_BOILERPLATE = re.compile(
+    r"insurance|dental|vision|401\(?k|pto\b|paid time off|parental leave|wellness|stipend|equity|stock option|"
+    r"equal (?:employment )?opportunit|\beeo\b|affirmative action|without regard to|race, color|veteran status|"
+    r"disabilit|accommodation|privacy (?:notice|policy)|applicant privacy|e-verify|background check|drug test|"
+    r"authorized to work|sponsorship|pay transparency|salary range|compensation range|benefits include|we offer", re.I)
+_SENTENCE = re.compile(r"(?<=[.!?;•·])\s+|\n+")
+
+
+def _requirements_only(text):
+    return " ".join(s for s in _SENTENCE.split(text) if not _BOILERPLATE.search(s))
+
+
 def extract_skills(text, limit=40):
     """Skill numbers (positions in config/skills.json) found in the text."""
     if not text:
         return []
     rx, alias, _ = _skill_table()
     found = []
-    for m in rx.finditer(text.lower()):
+    for m in rx.finditer(_requirements_only(text).lower()):
         i = alias[m.group(1)]
         if i not in found:
             found.append(i)

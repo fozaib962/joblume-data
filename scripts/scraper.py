@@ -1368,13 +1368,13 @@ def fetch_all_jobs(companies, fetcher, platform="ATS"):
     new_dead = set()
 
     MAX_WORKERS = {
-        "bamboohr": 10,
+        "bamboohr": 16,
         "greenhouse": 30,
-        "ashby": 5,
+        "ashby": 10,
         "lever": 30,
         "workday": 50,
         "icims": 30,
-        "paylocity": 5,
+        "paylocity": 10,
     }
 
     max_workers = MAX_WORKERS.get(platform_lower, 30)

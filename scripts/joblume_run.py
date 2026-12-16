@@ -222,6 +222,53 @@ def parse_workable_feed(stream):
     return active, jobs
 
 
+def fetch_workable_resumable():
+    """Workable's feed is one file of several hundred MB, and its server ends each
+    connection after a minute or two. Keep the bytes already received and ask for
+    the rest (HTTP Range) until the whole file is here, then parse it."""
+    import gzip, tempfile
+    url = up.WORKABLE_FEED_URL
+    print("=" * 80 + f"\nFETCHING JOBS FROM PLATFORM: WORKABLE (resumable)\n" + "=" * 80)
+    started = time.monotonic()
+    with tempfile.TemporaryFile() as feed:
+        got, total, encoding, validator = 0, None, None, None
+        for part in range(60):
+            if time.monotonic() - started > 45 * 60:
+                print("  Workable: gave up after 45 minutes"); return {}, []
+            headers = {"User-Agent": random.choice(up.USER_AGENTS), "Accept-Encoding": "gzip"}
+            if got:
+                headers["Range"] = f"bytes={got}-"
+                if validator: headers["If-Range"] = validator
+            try:
+                with requests.get(url, headers=headers, stream=True, timeout=(30, 120), allow_redirects=False) as r:
+                    if got and r.status_code == 200:
+                        print("  Workable: server does not resume downloads"); return {}, []
+                    if r.status_code not in (200, 206):
+                        print(f"  Workable: HTTP {r.status_code}"); return {}, []
+                    if not got:
+                        encoding = (r.headers.get("Content-Encoding") or "").lower()
+                        validator = r.headers.get("ETag") or r.headers.get("Last-Modified")
+                        total = int(r.headers["Content-Length"]) if r.headers.get("Content-Length", "").isdigit() else None
+                    for chunk in r.raw.stream(1 << 20, decode_content=False):
+                        feed.write(chunk); got += len(chunk)
+                if total is None or got >= total:
+                    break
+            except Exception as e:  # noqa: BLE001 - a dropped connection: ask for the rest
+                print(f"  Workable part {part + 1} stopped at {got / 1e6:,.0f} MB: {type(e).__name__}")
+            time.sleep(2)
+        else:
+            print("  Workable: too many parts"); return {}, []
+        print(f"  Workable: downloaded {got / 1e6:,.0f} MB in {time.monotonic() - started:,.0f}s")
+        feed.seek(0)
+        try:
+            stream = gzip.GzipFile(fileobj=feed) if "gzip" in (encoding or "") else feed
+            active, jobs = parse_workable_feed(stream)
+        except Exception as e:  # noqa: BLE001
+            print(f"  Workable: could not read the feed: {e}"); return {}, []
+    print(f"  Workable: {len(jobs):,} jobs from {len(active):,} companies")
+    return active, jobs
+
+
 def main():
     # main() looks these names up in the upstream module when it starts.
     up.fetch_company_jobs_greenhouse = fetch_greenhouse
@@ -230,20 +277,12 @@ def main():
     up.parse_workable_feed = parse_workable_feed
     up.SOURCE_TYPE = "automated"
     # Joblume's free public boards run alongside the upstream platforms.
-    orig_workable = up.fetch_workable_jobs
-
     def workable_and_boards():
-        # The Workable feed is one very large download that sometimes drops part-way: try up to 3 times.
         a1, j1 = {}, []
-        for attempt in range(3):
-            try:
-                a1, j1 = orig_workable()
-            except Exception as e:  # noqa: BLE001
-                print(f"  Workable attempt {attempt + 1} failed: {e}")
-            if j1:
-                break
-            print(f"  Workable returned no jobs (attempt {attempt + 1} of 3); retrying in 30s")
-            time.sleep(30)
+        try:
+            a1, j1 = fetch_workable_resumable()
+        except Exception as e:  # noqa: BLE001
+            print(f"  Workable failed: {e}")
         import jl_boards
         a2, j2 = jl_boards.fetch_all()
         return {**a1, **a2}, j1 + j2

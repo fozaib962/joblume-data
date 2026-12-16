@@ -77,8 +77,9 @@ jobs:
 
       - name: Remember companies that closed their job boards
         run: |
-          git add data/dead_slugs
-          git commit -qm "Closed company boards $(date -u +%F)" && git pull -q --rebase && git push -q || echo "nothing to save"
+          git add data/dead_slugs data/*.json
+          git commit -qm "Closed company boards $(date -u +%F)" || echo "nothing to save"
+          git pull -q --rebase --autostash -X theirs && git push -q || echo "could not save the list this time"
 
       - name: Publish today's files to the feed branch
         run: |

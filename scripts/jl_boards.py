@@ -169,6 +169,45 @@ def arbeitnow():
     return _done("Arbeitnow", jobs)
 
 
+def workable_search(days=30, max_minutes=38):
+    """Workable's public job search (jobs.workable.com), newest first, 20 a page.
+    Replaces the single huge Workable feed, whose server ends every download
+    after a minute or two. Stops after max_minutes and keeps what it has."""
+    base = "https://jobs.workable.com/api/v1/jobs"
+    params = {"query": "", "location": "", "limit": 20, "day_range": days}
+    jobs, seen, token, start, pages = [], set(), None, time.monotonic(), 0
+    modes = {"remote": "r", "hybrid": "h", "on_site": "o"}
+    while time.monotonic() - start < max_minutes * 60:
+        if token:
+            params["pageToken"] = token
+        r = _get(base, params=params)
+        if not r:
+            break
+        data = r.json()
+        for j in data.get("jobs") or []:
+            if j.get("id") in seen or j.get("state", "published") != "published":
+                continue
+            seen.add(j.get("id"))
+            loc = (j.get("locations") or [""])[0]
+            if not loc:
+                l = j.get("location") or {}
+                loc = ", ".join(x for x in (l.get("city"), l.get("subregion"), l.get("countryName")) if x)
+            wp = j.get("workplace") or ""
+            text = (j.get("description") or "") + " " + (j.get("requirementsSection") or "")
+            job = _job("Workable", j.get("title"), (j.get("company") or {}).get("title") or "", loc or "Not specified",
+                       j.get("url"), j.get("created"), text, remote=(wp == "remote"), commitment=j.get("employmentType") or "")
+            if wp in modes:
+                job["jl_mode"] = modes[wp]
+            jobs.append(job)
+        pages += 1
+        token = data.get("nextPageToken")
+        if not token or not data.get("jobs"):
+            break
+        time.sleep(0.2)
+    print(f"  Workable search: {pages:,} pages in {(time.monotonic() - start) / 60:.0f} min")
+    return _done("Workable", jobs)
+
+
 ALL = [remotive, himalayas, remoteok, weworkremotely, jobicy, arbeitnow]
 
 

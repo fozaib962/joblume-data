@@ -280,7 +280,8 @@ def main():
     def workable_and_boards():
         a1, j1 = {}, []
         try:
-            a1, j1 = fetch_workable_resumable()
+            import jl_boards
+            a1, j1 = jl_boards.workable_search()
         except Exception as e:  # noqa: BLE001
             print(f"  Workable failed: {e}")
         import jl_boards

@@ -506,12 +506,10 @@
    "auditing",
    "internal audit",
    "sox",
-   "sarbanes-oxley",
-   "compliance"
+   "sarbanes-oxley"
   ],
   [
    "Tax",
-   "tax",
    "taxation",
    "tax preparation",
    "tax returns"
@@ -549,9 +547,12 @@
   ],
   [
    "Insurance",
-   "insurance",
    "claims processing",
-   "policy administration"
+   "policy administration",
+   "insurance agent",
+   "insurance sales",
+   "insurance industry",
+   "insurance claims"
   ],
   [
    "Project Management",
@@ -612,13 +613,12 @@
    "Supply Chain",
    "supply chain",
    "procurement",
-   "purchasing",
-   "sourcing",
    "vendor management",
    "logistics",
    "inventory management",
    "inventory control",
-   "warehouse management"
+   "warehouse management",
+   "strategic sourcing"
   ],
   [
    "Figma",
@@ -769,17 +769,12 @@
    "b2c sales",
    "inside sales",
    "outside sales",
-   "selling",
-   "closing deals",
-   "quota"
+   "closing deals"
   ],
   [
    "Business Development",
    "business development",
-   "partnerships",
-   "new business",
    "prospecting",
-   "outbound",
    "cold calling",
    "lead qualification"
   ],
@@ -827,7 +822,6 @@
    "sourcing candidates",
    "full-cycle recruiting",
    "full cycle recruiting",
-   "interviewing",
    "applicant tracking",
    "workday recruiting"
   ],
@@ -848,9 +842,7 @@
    "learning and development",
    "l&d",
    "instructional design",
-   "curriculum development",
-   "coaching",
-   "mentoring"
+   "curriculum development"
   ],
   [
    "Teaching",
@@ -872,15 +864,17 @@
   ],
   [
    "Healthcare",
-   "healthcare",
-   "health care",
    "hipaa",
    "ehr",
    "emr",
    "epic",
    "cerner",
    "medical records",
-   "medical terminology"
+   "medical terminology",
+   "healthcare setting",
+   "healthcare industry",
+   "clinical setting",
+   "patient-facing"
   ],
   [
    "Medical Billing",
@@ -900,14 +894,15 @@
   ],
   [
    "Legal",
-   "legal",
    "paralegal",
    "litigation",
-   "contracts",
    "contract management",
    "legal research",
    "corporate law",
-   "e-discovery"
+   "e-discovery",
+   "legal assistant",
+   "legal department",
+   "law firm"
   ],
   [
    "Real Estate",
@@ -962,12 +957,15 @@
   ],
   [
    "Retail",
-   "retail",
    "merchandising",
    "point of sale",
    "pos",
    "cash handling",
-   "store operations"
+   "store operations",
+   "retail store",
+   "retail sales",
+   "retail experience",
+   "retail operations"
   ],
   [
    "Hospitality",
@@ -1308,15 +1306,16 @@
    "Social Work",
    "social work",
    "case management",
-   "counseling",
    "behavioral health",
-   "mental health"
+   "social worker",
+   "case manager"
   ],
   [
    "Dental",
-   "dental",
    "dental assistant",
-   "dental hygienist"
+   "dental hygienist",
+   "dental office",
+   "dental clinic"
   ],
   [
    "Veterinary",
@@ -1505,7 +1504,6 @@
   ],
   [
    "Privacy",
-   "privacy",
    "gdpr",
    "ccpa",
    "data protection"

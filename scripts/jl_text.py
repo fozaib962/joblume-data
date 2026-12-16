@@ -21,7 +21,7 @@ def strip_html(text):
 # ---------------------------------------------------------------- experience
 _NUM_WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7,
               "eight": 8, "nine": 9, "ten": 10, "twelve": 12, "fifteen": 15}
-_N = r"(\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|twelve|fifteen)"
+_N = r"(?<![\d.])(\d{1,2}(?:\.\d)?|one|two|three|four|five|six|seven|eight|nine|ten|twelve|fifteen)"
 # "3+ years of experience", "3-5 years experience", "minimum of 2 years' professional experience"
 _EXP_AFTER = re.compile(
     _N + r"\s*(?:\+|plus)?\s*(?:(?:-|–|to|or)\s*" + _N + r"\s*\+?\s*)?(?:years?|yrs?)['’]?"
@@ -36,7 +36,12 @@ _NO_EXP = re.compile(r"\bno (?:prior |previous |work )?experience (?:is )?(?:req
 
 def _num(s):
     s = s.lower()
-    return _NUM_WORDS.get(s, int(s) if s.isdigit() else None)
+    if s in _NUM_WORDS:
+        return _NUM_WORDS[s]
+    try:
+        return int(float(s))
+    except ValueError:
+        return None
 
 
 def extract_years(text):

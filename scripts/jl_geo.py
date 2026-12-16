@@ -53,7 +53,9 @@ _city_country = None
 # Big cities whose names are also used by small towns elsewhere (Prague, Oklahoma;
 # Paris, Texas …). A job that names only the city means the big one.
 WORLD_CITIES = {
-    "prague": "CZ", "praha": "CZ", "warsaw": "PL", "krakow": "PL", "wroclaw": "PL", "budapest": "HU", "vienna": "AT",
+    "prague": "CZ", "praha": "CZ", "warsaw": "PL", "krakow": "PL", "wroclaw": "PL", "kraków": "PL", "wrocław": "PL",
+    "gdansk": "PL", "gdańsk": "PL", "poznan": "PL", "poznań": "PL", "lodz": "PL", "łódź": "PL", "katowice": "PL",
+    "nottingham": "GB", "sheffield": "GB", "leicester": "GB", "southampton": "GB", "brighton": "GB", "reading, uk": "GB", "budapest": "HU", "vienna": "AT",
     "munich": "DE", "hamburg": "DE", "frankfurt": "DE", "cologne": "DE", "stuttgart": "DE", "dusseldorf": "DE",
     "amsterdam": "NL", "rotterdam": "NL", "utrecht": "NL", "eindhoven": "NL", "brussels": "BE", "antwerp": "BE",
     "copenhagen": "DK", "stockholm": "SE", "gothenburg": "SE", "oslo": "NO", "helsinki": "FI", "zurich": "CH",

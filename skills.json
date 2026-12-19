@@ -1,0 +1,1644 @@
+{
+ "version": 1,
+ "note": "Each entry: the skill's display name first, then other ways it is written. Matching ignores case. Add new skills at the END only: jobs store skills by position.",
+ "skills": [
+  [
+   "SQL",
+   "sql",
+   "t-sql",
+   "tsql",
+   "pl/sql",
+   "plsql",
+   "mysql",
+   "postgresql",
+   "postgres",
+   "sql server",
+   "ms sql"
+  ],
+  [
+   "Excel",
+   "excel",
+   "ms excel",
+   "microsoft excel",
+   "advanced excel",
+   "vlookup",
+   "pivot tables",
+   "pivot table",
+   "xlookup"
+  ],
+  [
+   "Python",
+   "python",
+   "pandas",
+   "numpy"
+  ],
+  [
+   "R",
+   "r programming",
+   "rstudio",
+   "r studio",
+   "tidyverse",
+   "ggplot2"
+  ],
+  [
+   "Tableau",
+   "tableau"
+  ],
+  [
+   "Power BI",
+   "power bi",
+   "powerbi",
+   "dax",
+   "power query"
+  ],
+  [
+   "Looker",
+   "looker",
+   "lookml",
+   "looker studio",
+   "google data studio"
+  ],
+  [
+   "Statistics",
+   "statistics",
+   "statistical analysis",
+   "regression",
+   "hypothesis testing",
+   "a/b testing",
+   "ab testing",
+   "experimentation"
+  ],
+  [
+   "Data Visualization",
+   "data visualization",
+   "data visualisation",
+   "dashboards",
+   "dashboarding",
+   "reporting dashboards"
+  ],
+  [
+   "Data Analysis",
+   "data analysis",
+   "data analytics",
+   "analytics",
+   "data-driven",
+   "analyzing data",
+   "analysing data"
+  ],
+  [
+   "Machine Learning",
+   "machine learning",
+   "ml models",
+   "scikit-learn",
+   "sklearn",
+   "predictive modeling",
+   "predictive modelling"
+  ],
+  [
+   "Deep Learning",
+   "deep learning",
+   "neural networks",
+   "pytorch",
+   "tensorflow",
+   "keras"
+  ],
+  [
+   "NLP",
+   "nlp",
+   "natural language processing",
+   "llm",
+   "llms",
+   "large language models",
+   "generative ai",
+   "genai"
+  ],
+  [
+   "Spark",
+   "spark",
+   "pyspark",
+   "apache spark",
+   "databricks"
+  ],
+  [
+   "Snowflake",
+   "snowflake"
+  ],
+  [
+   "BigQuery",
+   "bigquery",
+   "big query"
+  ],
+  [
+   "Redshift",
+   "redshift"
+  ],
+  [
+   "dbt",
+   "dbt"
+  ],
+  [
+   "Airflow",
+   "airflow",
+   "apache airflow"
+  ],
+  [
+   "ETL",
+   "etl",
+   "elt",
+   "data pipelines",
+   "data pipeline",
+   "data integration"
+  ],
+  [
+   "Data Modeling",
+   "data modeling",
+   "data modelling",
+   "dimensional modeling",
+   "star schema"
+  ],
+  [
+   "Data Warehousing",
+   "data warehouse",
+   "data warehousing",
+   "data lake",
+   "lakehouse"
+  ],
+  [
+   "Kafka",
+   "kafka"
+  ],
+  [
+   "Hadoop",
+   "hadoop",
+   "hive",
+   "hdfs"
+  ],
+  [
+   "MongoDB",
+   "mongodb",
+   "mongo"
+  ],
+  [
+   "NoSQL",
+   "nosql",
+   "dynamodb",
+   "cassandra",
+   "redis"
+  ],
+  [
+   "JavaScript",
+   "javascript",
+   "js",
+   "es6"
+  ],
+  [
+   "TypeScript",
+   "typescript"
+  ],
+  [
+   "React",
+   "react",
+   "react.js",
+   "reactjs",
+   "next.js",
+   "nextjs"
+  ],
+  [
+   "Angular",
+   "angular",
+   "angularjs"
+  ],
+  [
+   "Vue",
+   "vue",
+   "vue.js",
+   "vuejs",
+   "nuxt"
+  ],
+  [
+   "Node.js",
+   "node.js",
+   "nodejs",
+   "express.js",
+   "expressjs"
+  ],
+  [
+   "HTML/CSS",
+   "html",
+   "css",
+   "html5",
+   "css3",
+   "sass",
+   "tailwind"
+  ],
+  [
+   "Java",
+   "java",
+   "spring boot",
+   "spring framework",
+   "j2ee"
+  ],
+  [
+   "C#",
+   "c#",
+   ".net",
+   "dotnet",
+   "asp.net",
+   ".net core"
+  ],
+  [
+   "C++",
+   "c++",
+   "cpp"
+  ],
+  [
+   "Go",
+   "golang"
+  ],
+  [
+   "Rust",
+   "rust"
+  ],
+  [
+   "Ruby",
+   "ruby",
+   "ruby on rails",
+   "rails"
+  ],
+  [
+   "PHP",
+   "php",
+   "laravel",
+   "symfony",
+   "wordpress"
+  ],
+  [
+   "Swift",
+   "swift",
+   "ios development",
+   "swiftui"
+  ],
+  [
+   "Kotlin",
+   "kotlin",
+   "android development"
+  ],
+  [
+   "Scala",
+   "scala"
+  ],
+  [
+   "GraphQL",
+   "graphql"
+  ],
+  [
+   "REST APIs",
+   "rest api",
+   "rest apis",
+   "restful",
+   "api development",
+   "apis"
+  ],
+  [
+   "Microservices",
+   "microservices",
+   "microservice"
+  ],
+  [
+   "AWS",
+   "aws",
+   "amazon web services",
+   "ec2",
+   "s3",
+   "lambda"
+  ],
+  [
+   "Azure",
+   "azure",
+   "microsoft azure"
+  ],
+  [
+   "Google Cloud",
+   "gcp",
+   "google cloud",
+   "google cloud platform"
+  ],
+  [
+   "Docker",
+   "docker",
+   "containers",
+   "containerization"
+  ],
+  [
+   "Kubernetes",
+   "kubernetes",
+   "k8s",
+   "eks",
+   "aks",
+   "gke"
+  ],
+  [
+   "Terraform",
+   "terraform",
+   "infrastructure as code",
+   "iac",
+   "cloudformation"
+  ],
+  [
+   "CI/CD",
+   "ci/cd",
+   "cicd",
+   "continuous integration",
+   "jenkins",
+   "github actions",
+   "gitlab ci",
+   "circleci"
+  ],
+  [
+   "Linux",
+   "linux",
+   "unix",
+   "bash",
+   "shell scripting"
+  ],
+  [
+   "Git",
+   "git",
+   "github",
+   "gitlab",
+   "bitbucket",
+   "version control"
+  ],
+  [
+   "Testing",
+   "unit testing",
+   "test automation",
+   "automated testing",
+   "selenium",
+   "cypress",
+   "playwright",
+   "jest",
+   "pytest",
+   "qa testing",
+   "quality assurance"
+  ],
+  [
+   "Agile",
+   "agile",
+   "scrum",
+   "kanban",
+   "sprint planning"
+  ],
+  [
+   "Jira",
+   "jira",
+   "confluence",
+   "atlassian"
+  ],
+  [
+   "Cybersecurity",
+   "cybersecurity",
+   "cyber security",
+   "information security",
+   "infosec",
+   "security operations",
+   "soc",
+   "siem",
+   "splunk"
+  ],
+  [
+   "Networking",
+   "networking",
+   "tcp/ip",
+   "dns",
+   "firewalls",
+   "cisco",
+   "ccna",
+   "vpn"
+  ],
+  [
+   "IT Support",
+   "help desk",
+   "helpdesk",
+   "technical support",
+   "desktop support",
+   "it support",
+   "troubleshooting",
+   "active directory",
+   "windows server",
+   "office 365",
+   "microsoft 365"
+  ],
+  [
+   "Salesforce",
+   "salesforce",
+   "sfdc",
+   "salesforce crm"
+  ],
+  [
+   "HubSpot",
+   "hubspot"
+  ],
+  [
+   "CRM",
+   "crm",
+   "customer relationship management",
+   "zoho",
+   "dynamics 365",
+   "pipedrive"
+  ],
+  [
+   "SAP",
+   "sap",
+   "s/4hana",
+   "sap erp"
+  ],
+  [
+   "Oracle",
+   "oracle",
+   "oracle erp",
+   "oracle netsuite"
+  ],
+  [
+   "NetSuite",
+   "netsuite"
+  ],
+  [
+   "Workday",
+   "workday hcm",
+   "workday financials"
+  ],
+  [
+   "QuickBooks",
+   "quickbooks",
+   "quick books",
+   "xero"
+  ],
+  [
+   "Accounting",
+   "accounting",
+   "gaap",
+   "ifrs",
+   "general ledger",
+   "accounts payable",
+   "accounts receivable",
+   "reconciliation",
+   "reconciliations",
+   "month-end close",
+   "month end close",
+   "journal entries"
+  ],
+  [
+   "Financial Analysis",
+   "financial analysis",
+   "financial modeling",
+   "financial modelling",
+   "fp&a",
+   "forecasting",
+   "budgeting",
+   "variance analysis",
+   "valuation",
+   "dcf"
+  ],
+  [
+   "Audit",
+   "audit",
+   "auditing",
+   "internal audit",
+   "sox",
+   "sarbanes-oxley"
+  ],
+  [
+   "Tax",
+   "taxation",
+   "tax preparation",
+   "tax returns"
+  ],
+  [
+   "CPA",
+   "cpa",
+   "certified public accountant"
+  ],
+  [
+   "CFA",
+   "cfa"
+  ],
+  [
+   "Payroll",
+   "payroll",
+   "adp",
+   "paychex",
+   "gusto"
+  ],
+  [
+   "Bookkeeping",
+   "bookkeeping",
+   "bookkeeper"
+  ],
+  [
+   "Banking",
+   "banking",
+   "credit analysis",
+   "underwriting",
+   "loan processing",
+   "kyc",
+   "aml",
+   "anti-money laundering"
+  ],
+  [
+   "Insurance",
+   "claims processing",
+   "policy administration",
+   "insurance agent",
+   "insurance sales",
+   "insurance industry",
+   "insurance claims"
+  ],
+  [
+   "Project Management",
+   "project management",
+   "project planning",
+   "project manager",
+   "managing projects",
+   "project coordination"
+  ],
+  [
+   "PMP",
+   "pmp",
+   "project management professional",
+   "capm",
+   "prince2"
+  ],
+  [
+   "Product Management",
+   "product management",
+   "product roadmap",
+   "roadmap",
+   "product strategy",
+   "product requirements",
+   "prd",
+   "user stories"
+  ],
+  [
+   "Stakeholder Management",
+   "stakeholder management",
+   "stakeholder communication",
+   "cross-functional",
+   "cross functional"
+  ],
+  [
+   "Business Analysis",
+   "business analysis",
+   "requirements gathering",
+   "business requirements",
+   "process mapping",
+   "gap analysis",
+   "use cases"
+  ],
+  [
+   "Process Improvement",
+   "process improvement",
+   "six sigma",
+   "lean six sigma",
+   "continuous improvement",
+   "kaizen"
+  ],
+  [
+   "Operations",
+   "operations management",
+   "business operations",
+   "operational excellence"
+  ],
+  [
+   "Supply Chain",
+   "supply chain",
+   "procurement",
+   "vendor management",
+   "logistics",
+   "inventory management",
+   "inventory control",
+   "warehouse management",
+   "strategic sourcing"
+  ],
+  [
+   "Figma",
+   "figma",
+   "figjam"
+  ],
+  [
+   "Adobe Creative Suite",
+   "adobe creative suite",
+   "adobe creative cloud",
+   "photoshop",
+   "illustrator",
+   "indesign",
+   "after effects",
+   "premiere pro",
+   "adobe xd",
+   "lightroom"
+  ],
+  [
+   "UX Design",
+   "ux design",
+   "user experience",
+   "ux research",
+   "user research",
+   "usability testing",
+   "wireframing",
+   "wireframes",
+   "prototyping",
+   "information architecture"
+  ],
+  [
+   "UI Design",
+   "ui design",
+   "user interface",
+   "visual design",
+   "design systems",
+   "interaction design"
+  ],
+  [
+   "Graphic Design",
+   "graphic design",
+   "branding",
+   "brand design",
+   "layout design",
+   "typography"
+  ],
+  [
+   "Video Editing",
+   "video editing",
+   "video production",
+   "final cut",
+   "davinci resolve",
+   "motion graphics"
+  ],
+  [
+   "Copywriting",
+   "copywriting",
+   "copy writing",
+   "content writing",
+   "proofreading",
+   "technical writing"
+  ],
+  [
+   "Content Marketing",
+   "content marketing",
+   "content strategy",
+   "content creation",
+   "blogging"
+  ],
+  [
+   "SEO",
+   "seo",
+   "search engine optimization",
+   "keyword research",
+   "semrush",
+   "ahrefs"
+  ],
+  [
+   "SEM / Paid Ads",
+   "sem",
+   "ppc",
+   "paid search",
+   "google ads",
+   "adwords",
+   "paid social",
+   "facebook ads",
+   "meta ads",
+   "linkedin ads",
+   "paid media"
+  ],
+  [
+   "Social Media",
+   "social media",
+   "social media marketing",
+   "instagram",
+   "tiktok",
+   "community management"
+  ],
+  [
+   "Email Marketing",
+   "email marketing",
+   "email campaigns",
+   "mailchimp",
+   "klaviyo",
+   "marketo",
+   "pardot",
+   "braze"
+  ],
+  [
+   "Marketing Analytics",
+   "google analytics",
+   "ga4",
+   "marketing analytics",
+   "attribution",
+   "conversion rate optimization",
+   "cro"
+  ],
+  [
+   "Digital Marketing",
+   "digital marketing",
+   "online marketing",
+   "growth marketing",
+   "demand generation",
+   "lead generation",
+   "performance marketing"
+  ],
+  [
+   "Marketing Automation",
+   "marketing automation",
+   "automation workflows"
+  ],
+  [
+   "Public Relations",
+   "public relations",
+   "media relations",
+   "press releases"
+  ],
+  [
+   "Event Planning",
+   "event planning",
+   "event management",
+   "trade shows"
+  ],
+  [
+   "Sales",
+   "sales",
+   "b2b sales",
+   "b2c sales",
+   "inside sales",
+   "outside sales",
+   "closing deals"
+  ],
+  [
+   "Business Development",
+   "business development",
+   "prospecting",
+   "cold calling",
+   "lead qualification"
+  ],
+  [
+   "Account Management",
+   "account management",
+   "key accounts",
+   "client relationships",
+   "client management",
+   "upselling",
+   "renewals"
+  ],
+  [
+   "Customer Success",
+   "customer success",
+   "customer retention",
+   "churn",
+   "onboarding customers",
+   "customer onboarding",
+   "nps"
+  ],
+  [
+   "Customer Service",
+   "customer service",
+   "customer support",
+   "client support",
+   "call center",
+   "contact center",
+   "zendesk",
+   "freshdesk",
+   "intercom",
+   "ticketing"
+  ],
+  [
+   "Negotiation",
+   "negotiation",
+   "negotiating",
+   "contract negotiation"
+  ],
+  [
+   "Recruiting",
+   "recruiting",
+   "recruitment",
+   "talent acquisition",
+   "sourcing candidates",
+   "full-cycle recruiting",
+   "full cycle recruiting",
+   "applicant tracking",
+   "workday recruiting"
+  ],
+  [
+   "HR",
+   "human resources",
+   "hr",
+   "hris",
+   "employee relations",
+   "benefits administration",
+   "onboarding",
+   "performance management",
+   "hr policies"
+  ],
+  [
+   "Training",
+   "training and development",
+   "learning and development",
+   "l&d",
+   "instructional design",
+   "curriculum development"
+  ],
+  [
+   "Teaching",
+   "teaching",
+   "lesson planning",
+   "classroom management",
+   "tutoring",
+   "special education"
+  ],
+  [
+   "Nursing",
+   "nursing",
+   "registered nurse",
+   "rn",
+   "patient care",
+   "bls",
+   "acls",
+   "medication administration"
+  ],
+  [
+   "Healthcare",
+   "hipaa",
+   "ehr",
+   "emr",
+   "epic",
+   "cerner",
+   "medical records",
+   "medical terminology",
+   "healthcare setting",
+   "healthcare industry",
+   "clinical setting",
+   "patient-facing"
+  ],
+  [
+   "Medical Billing",
+   "medical billing",
+   "medical coding",
+   "icd-10",
+   "cpt coding",
+   "revenue cycle"
+  ],
+  [
+   "Pharmacy",
+   "pharmacy",
+   "pharmaceutical",
+   "clinical research",
+   "clinical trials",
+   "gcp compliance"
+  ],
+  [
+   "Legal",
+   "paralegal",
+   "litigation",
+   "contract management",
+   "legal research",
+   "corporate law",
+   "e-discovery",
+   "legal assistant",
+   "legal department",
+   "law firm"
+  ],
+  [
+   "Real Estate",
+   "real estate",
+   "property management",
+   "leasing",
+   "mortgage"
+  ],
+  [
+   "Construction",
+   "construction",
+   "construction management",
+   "estimating",
+   "autocad",
+   "revit",
+   "bim",
+   "civil engineering"
+  ],
+  [
+   "Mechanical Engineering",
+   "mechanical engineering",
+   "solidworks",
+   "cad",
+   "catia",
+   "ansys",
+   "gd&t"
+  ],
+  [
+   "Electrical Engineering",
+   "electrical engineering",
+   "pcb",
+   "circuit design",
+   "embedded systems",
+   "plc",
+   "scada",
+   "matlab"
+  ],
+  [
+   "Manufacturing",
+   "manufacturing",
+   "quality control",
+   "iso 9001",
+   "gmp",
+   "assembly"
+  ],
+  [
+   "Driving / CDL",
+   "cdl",
+   "commercial driver",
+   "forklift",
+   "delivery driver"
+  ],
+  [
+   "Retail",
+   "merchandising",
+   "point of sale",
+   "pos",
+   "cash handling",
+   "store operations",
+   "retail store",
+   "retail sales",
+   "retail experience",
+   "retail operations"
+  ],
+  [
+   "Hospitality",
+   "hospitality",
+   "food service",
+   "restaurant",
+   "front desk",
+   "guest services"
+  ],
+  [
+   "Administrative",
+   "administrative",
+   "administrative support",
+   "data entry",
+   "scheduling",
+   "calendar management",
+   "office management",
+   "executive assistant",
+   "filing",
+   "travel arrangements"
+  ],
+  [
+   "Microsoft Office",
+   "microsoft office",
+   "ms office",
+   "powerpoint",
+   "office suite"
+  ],
+  [
+   "Google Workspace",
+   "google workspace",
+   "g suite",
+   "google sheets",
+   "google docs"
+  ],
+  [
+   "Communication",
+   "communication skills",
+   "written communication",
+   "verbal communication",
+   "presentation skills",
+   "public speaking"
+  ],
+  [
+   "Leadership",
+   "leadership",
+   "team leadership",
+   "people management",
+   "managing teams",
+   "team management",
+   "led a team",
+   "direct reports"
+  ],
+  [
+   "Problem Solving",
+   "problem solving",
+   "problem-solving",
+   "critical thinking",
+   "analytical skills"
+  ],
+  [
+   "Research",
+   "market research",
+   "competitive analysis",
+   "qualitative research",
+   "quantitative research",
+   "surveys"
+  ],
+  [
+   "Spanish",
+   "spanish",
+   "bilingual spanish",
+   "español"
+  ],
+  [
+   "French",
+   "french",
+   "français"
+  ],
+  [
+   "German",
+   "german",
+   "deutsch"
+  ],
+  [
+   "Mandarin",
+   "mandarin",
+   "chinese"
+  ],
+  [
+   "Arabic",
+   "arabic"
+  ],
+  [
+   "Urdu / Hindi",
+   "urdu",
+   "hindi"
+  ],
+  [
+   "Portuguese",
+   "portuguese"
+  ],
+  [
+   "Japanese",
+   "japanese"
+  ],
+  [
+   "Security Clearance",
+   "security clearance",
+   "secret clearance",
+   "top secret",
+   "ts/sci",
+   "public trust"
+  ],
+  [
+   "ServiceNow",
+   "servicenow",
+   "itil",
+   "itsm"
+  ],
+  [
+   "Shopify",
+   "shopify",
+   "e-commerce",
+   "ecommerce",
+   "woocommerce",
+   "amazon seller"
+  ],
+  [
+   "Blockchain",
+   "blockchain",
+   "web3",
+   "solidity",
+   "smart contracts"
+  ],
+  [
+   "Game Development",
+   "unity",
+   "unreal engine",
+   "game development",
+   "game design"
+  ],
+  [
+   "Mobile Development",
+   "mobile development",
+   "react native",
+   "flutter",
+   "ios",
+   "android"
+  ],
+  [
+   "Full Stack",
+   "full stack",
+   "full-stack",
+   "fullstack"
+  ],
+  [
+   "Backend",
+   "backend",
+   "back-end",
+   "back end",
+   "server-side"
+  ],
+  [
+   "Frontend",
+   "frontend",
+   "front-end",
+   "front end",
+   "client-side"
+  ],
+  [
+   "DevOps",
+   "devops",
+   "site reliability",
+   "sre",
+   "observability",
+   "monitoring",
+   "datadog",
+   "prometheus",
+   "grafana"
+  ],
+  [
+   "Data Engineering",
+   "data engineering",
+   "data engineer"
+  ],
+  [
+   "Data Science",
+   "data science",
+   "data scientist"
+  ],
+  [
+   "MLOps",
+   "mlops",
+   "model deployment",
+   "sagemaker",
+   "vertex ai",
+   "mlflow"
+  ],
+  [
+   "Computer Vision",
+   "computer vision",
+   "opencv",
+   "image processing"
+  ],
+  [
+   "Excel VBA",
+   "vba",
+   "macros",
+   "excel macros"
+  ],
+  [
+   "Alteryx",
+   "alteryx"
+  ],
+  [
+   "SAS",
+   "sas",
+   "sas programming"
+  ],
+  [
+   "SPSS",
+   "spss",
+   "stata"
+  ],
+  [
+   "Visio",
+   "visio",
+   "lucidchart",
+   "process diagrams"
+  ],
+  [
+   "Smartsheet",
+   "smartsheet",
+   "asana",
+   "monday.com",
+   "trello",
+   "clickup",
+   "ms project",
+   "microsoft project"
+  ],
+  [
+   "Notion",
+   "notion",
+   "airtable"
+  ],
+  [
+   "Zapier",
+   "zapier",
+   "make.com",
+   "no-code",
+   "low-code",
+   "power automate",
+   "power apps"
+  ],
+  [
+   "UiPath",
+   "uipath",
+   "rpa",
+   "robotic process automation",
+   "automation anywhere"
+  ],
+  [
+   "ERP",
+   "erp",
+   "enterprise resource planning",
+   "odoo"
+  ],
+  [
+   "Risk Management",
+   "risk management",
+   "risk assessment",
+   "enterprise risk",
+   "operational risk",
+   "credit risk",
+   "market risk"
+  ],
+  [
+   "Investment",
+   "investment banking",
+   "private equity",
+   "venture capital",
+   "portfolio management",
+   "asset management",
+   "equity research",
+   "wealth management"
+  ],
+  [
+   "Trading",
+   "trading",
+   "derivatives",
+   "fixed income",
+   "equities",
+   "bloomberg terminal"
+  ],
+  [
+   "Pricing",
+   "pricing",
+   "pricing strategy",
+   "revenue management"
+  ],
+  [
+   "Customer Experience",
+   "customer experience",
+   "cx",
+   "voice of customer",
+   "csat"
+  ],
+  [
+   "Quality Assurance",
+   "qa",
+   "qa engineer",
+   "test cases",
+   "test plans",
+   "manual testing",
+   "regression testing"
+  ],
+  [
+   "Technical Writing",
+   "technical documentation",
+   "api documentation"
+  ],
+  [
+   "Localization",
+   "localization",
+   "translation",
+   "translator",
+   "interpreting"
+  ],
+  [
+   "Fundraising",
+   "fundraising",
+   "grant writing",
+   "donor relations",
+   "nonprofit"
+  ],
+  [
+   "Social Work",
+   "social work",
+   "case management",
+   "behavioral health",
+   "social worker",
+   "case manager"
+  ],
+  [
+   "Dental",
+   "dental assistant",
+   "dental hygienist",
+   "dental office",
+   "dental clinic"
+  ],
+  [
+   "Veterinary",
+   "veterinary",
+   "vet tech",
+   "animal care"
+  ],
+  [
+   "Pharmacy Technician",
+   "pharmacy technician",
+   "dispensing"
+  ],
+  [
+   "Laboratory",
+   "laboratory",
+   "lab techniques",
+   "pcr",
+   "cell culture",
+   "lims",
+   "assay development"
+  ],
+  [
+   "Biotech",
+   "biotechnology",
+   "biotech",
+   "molecular biology",
+   "bioinformatics",
+   "genomics"
+  ],
+  [
+   "Chemistry",
+   "chemistry",
+   "analytical chemistry",
+   "hplc",
+   "mass spectrometry"
+  ],
+  [
+   "Environmental",
+   "environmental",
+   "sustainability",
+   "esg",
+   "environmental health and safety",
+   "ehs",
+   "osha"
+  ],
+  [
+   "Energy",
+   "renewable energy",
+   "solar",
+   "oil and gas",
+   "utilities"
+  ],
+  [
+   "Aviation",
+   "aviation",
+   "aircraft maintenance",
+   "faa",
+   "a&p"
+  ],
+  [
+   "Automotive",
+   "automotive",
+   "auto mechanic",
+   "ase certified"
+  ],
+  [
+   "HVAC",
+   "hvac",
+   "refrigeration",
+   "epa 608"
+  ],
+  [
+   "Electrician",
+   "electrician",
+   "electrical wiring",
+   "nec",
+   "journeyman electrician"
+  ],
+  [
+   "Plumbing",
+   "plumbing",
+   "plumber",
+   "pipefitting"
+  ],
+  [
+   "Carpentry",
+   "carpentry",
+   "carpenter",
+   "framing",
+   "woodworking"
+  ],
+  [
+   "Welding",
+   "welding",
+   "welder",
+   "mig",
+   "tig"
+  ],
+  [
+   "Security Guard",
+   "security guard",
+   "security officer",
+   "loss prevention"
+  ],
+  [
+   "Cleaning",
+   "janitorial",
+   "custodial",
+   "housekeeping",
+   "cleaning"
+  ],
+  [
+   "Childcare",
+   "childcare",
+   "child care",
+   "early childhood education",
+   "nanny"
+  ],
+  [
+   "Caregiving",
+   "caregiver",
+   "home health",
+   "cna",
+   "certified nursing assistant",
+   "personal care"
+  ],
+  [
+   "Fitness",
+   "personal training",
+   "fitness",
+   "personal trainer",
+   "nutrition"
+  ],
+  [
+   "Photography",
+   "photography",
+   "photo editing",
+   "photographer"
+  ],
+  [
+   "Music & Audio",
+   "audio engineering",
+   "sound design",
+   "music production",
+   "pro tools"
+  ],
+  [
+   "Journalism",
+   "journalism",
+   "news writing",
+   "editorial"
+  ],
+  [
+   "Translation",
+   "translation services",
+   "transcription"
+  ],
+  [
+   "Consulting",
+   "consulting",
+   "management consulting",
+   "strategy consulting",
+   "advisory"
+  ],
+  [
+   "Strategy",
+   "strategic planning",
+   "business strategy",
+   "corporate strategy",
+   "go-to-market",
+   "gtm"
+  ],
+  [
+   "Change Management",
+   "change management",
+   "organizational change",
+   "transformation"
+  ],
+  [
+   "Data Governance",
+   "data governance",
+   "data quality",
+   "master data management",
+   "mdm",
+   "data stewardship"
+  ],
+  [
+   "Privacy",
+   "gdpr",
+   "ccpa",
+   "data protection"
+  ],
+  [
+   "Cloud Architecture",
+   "cloud architecture",
+   "solutions architect",
+   "solution architecture",
+   "system design",
+   "distributed systems",
+   "scalability"
+  ],
+  [
+   "Algorithms",
+   "algorithms",
+   "data structures",
+   "leetcode"
+  ],
+  [
+   "Embedded",
+   "embedded",
+   "firmware",
+   "rtos",
+   "microcontrollers",
+   "arduino",
+   "raspberry pi"
+  ],
+  [
+   "Robotics",
+   "robotics",
+   "ros",
+   "automation engineering",
+   "controls engineering"
+  ],
+  [
+   "Hardware Repair",
+   "hardware repair",
+   "soldering",
+   "electronics repair",
+   "mobile repair",
+   "phone repair",
+   "circuit repair",
+   "diagnostics"
+  ],
+  [
+   "GIS",
+   "gis",
+   "arcgis",
+   "qgis",
+   "geospatial"
+  ],
+  [
+   "Survey",
+   "surveying",
+   "land surveying"
+  ],
+  [
+   "Architecture",
+   "architectural design",
+   "sketchup",
+   "rhino",
+   "interior design"
+  ],
+  [
+   "Fashion",
+   "fashion design",
+   "apparel",
+   "textiles",
+   "merchandise planning"
+  ],
+  [
+   "Food Safety",
+   "food safety",
+   "servsafe",
+   "haccp"
+  ],
+  [
+   "Culinary",
+   "culinary",
+   "cooking",
+   "chef",
+   "line cook",
+   "kitchen management"
+  ],
+  [
+   "Bartending",
+   "bartending",
+   "bartender",
+   "mixology"
+  ],
+  [
+   "Hotel",
+   "hotel operations",
+   "reservations",
+   "concierge",
+   "property management system"
+  ],
+  [
+   "Travel",
+   "tour operations",
+   "ticketing agent"
+  ],
+  [
+   "Transportation",
+   "transportation",
+   "dispatch",
+   "fleet management",
+   "freight",
+   "shipping",
+   "receiving"
+  ],
+  [
+   "Import/Export",
+   "customs",
+   "freight forwarding",
+   "trade compliance"
+  ],
+  [
+   "Government",
+   "public sector",
+   "policy analysis",
+   "public policy"
+  ],
+  [
+   "Military",
+   "veteran",
+   "armed forces"
+  ],
+  [
+   "Education Admin",
+   "admissions",
+   "student services",
+   "academic advising",
+   "registrar"
+  ]
+ ]
+}

@@ -1,6 +1,22 @@
 [
+  "abcsupply|wd1|lwsupplycareers",
+  "abcsupply|wd1|tcicareers",
+  "allcatclaims|wd1|careersatcas",
   "allegion|wd5|interflex_belgium",
+  "benchmark|wd1|benchmark_careers",
   "bigcommerce|wd12|bigcommerce",
+  "brinks|wd5|brinkscareersus",
+  "brinks|wd5|sitio_dominicana",
+  "centific|wd1|centific_ecs_usa",
   "costjohnsfl|wd12|sjcboardofcountycommisionners",
-  "sorren|wd12|externalus"
+  "cyrusone|wd1|cyrusone",
+  "dtna|wd5|dtna_externalrobots",
+  "groupefdj|wd103|fdj",
+  "lnw|wd5|lightwonderexternalcareershttp",
+  "mattressfirm|wd1|salescareers",
+  "overstock|wd5|overstock_careers",
+  "sizemoreco|wd5|sizemorecareersrobots",
+  "sorren|wd12|externalus",
+  "umiami|wd1|umcareersite",
+  "vfc|wd5|timberland_emea_careers"
 ]

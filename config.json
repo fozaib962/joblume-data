@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "message": "",
+  "boards": [
+    { "id": "hiringcafe", "name": "HiringCafe", "color": "#f2994a", "url": "https://hiring.cafe/?searchState=%7B%22searchQuery%22%3A%22{q}%22%7D" },
+    { "id": "remoterocketship", "name": "Remote Rocketship", "color": "#7b5cff", "url": "https://www.remoterocketship.com/?jobTitle={q}" }
+  ],
+  "abbr": {}
+}

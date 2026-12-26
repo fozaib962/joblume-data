@@ -1,0 +1,221 @@
+{
+ "v": 1,
+ "generated": "2026-12-26T12:14:47+00:00",
+ "day": 20813,
+ "total": 264788,
+ "companies": 27002,
+ "cols": [
+  "t",
+  "c",
+  "l",
+  "cc",
+  "st",
+  "m",
+  "lv",
+  "y",
+  "sal",
+  "su",
+  "d",
+  "f",
+  "u",
+  "s",
+  "jt",
+  "v",
+  "ag",
+  "k"
+ ],
+ "sources": [
+  {
+   "id": "greenhouse",
+   "name": "Greenhouse",
+   "jobs": 73408,
+   "fresh": 73408,
+   "prev": 74334,
+   "status": "ok",
+   "carried": false
+  },
+  {
+   "id": "lever",
+   "name": "Lever",
+   "jobs": 17410,
+   "fresh": 17410,
+   "prev": 18159,
+   "status": "ok",
+   "carried": false
+  },
+  {
+   "id": "ashby",
+   "name": "Ashby",
+   "jobs": 21825,
+   "fresh": 21825,
+   "prev": 22083,
+   "status": "ok",
+   "carried": false
+  },
+  {
+   "id": "workable",
+   "name": "Workable",
+   "jobs": 4944,
+   "fresh": 200,
+   "prev": 8260,
+   "status": "degraded",
+   "carried": true
+  },
+  {
+   "id": "workday",
+   "name": "Workday",
+   "jobs": 26118,
+   "fresh": 26118,
+   "prev": 49946,
+   "status": "ok",
+   "carried": false
+  },
+  {
+   "id": "bamboohr",
+   "name": "BambooHR",
+   "jobs": 42152,
+   "fresh": 42152,
+   "prev": 42160,
+   "status": "ok",
+   "carried": false
+  },
+  {
+   "id": "icims",
+   "name": "iCIMS",
+   "jobs": 0,
+   "fresh": 0,
+   "prev": 61105,
+   "status": "down",
+   "carried": false
+  },
+  {
+   "id": "paylocity",
+   "name": "Paylocity",
+   "jobs": 69064,
+   "fresh": 69064,
+   "prev": 69770,
+   "status": "ok",
+   "carried": false
+  },
+  {
+   "id": "join",
+   "name": "Join",
+   "jobs": 8226,
+   "fresh": 8226,
+   "prev": 8335,
+   "status": "ok",
+   "carried": false
+  },
+  {
+   "id": "remotive",
+   "name": "Remotive",
+   "jobs": 11,
+   "fresh": 11,
+   "prev": 12,
+   "status": "ok",
+   "carried": false
+  },
+  {
+   "id": "himalayas",
+   "name": "Himalayas",
+   "jobs": 10020,
+   "fresh": 10020,
+   "prev": 10020,
+   "status": "ok",
+   "carried": false
+  },
+  {
+   "id": "remoteok",
+   "name": "RemoteOK",
+   "jobs": 100,
+   "fresh": 100,
+   "prev": 100,
+   "status": "ok",
+   "carried": false
+  },
+  {
+   "id": "weworkremotely",
+   "name": "WeWorkRemotely",
+   "jobs": 85,
+   "fresh": 85,
+   "prev": 85,
+   "status": "ok",
+   "carried": false
+  },
+  {
+   "id": "jobicy",
+   "name": "Jobicy",
+   "jobs": 100,
+   "fresh": 100,
+   "prev": 100,
+   "status": "ok",
+   "carried": false
+  },
+  {
+   "id": "arbeitnow",
+   "name": "Arbeitnow",
+   "jobs": 3616,
+   "fresh": 3616,
+   "prev": 3987,
+   "status": "ok",
+   "carried": false
+  }
+ ],
+ "shards": {
+  "anywhere": {
+   "file": "shards/anywhere.json.gz",
+   "jobs": 8156,
+   "bytes": 433243,
+   "hash": "cd6388ececbc1203"
+  },
+  "apac": {
+   "file": "shards/apac.json.gz",
+   "jobs": 14624,
+   "bytes": 744085,
+   "hash": "3b88848934938451"
+  },
+  "ca": {
+   "file": "shards/ca.json.gz",
+   "jobs": 9642,
+   "bytes": 414805,
+   "hash": "ad182b343643e35a"
+  },
+  "eu": {
+   "file": "shards/eu.json.gz",
+   "jobs": 25893,
+   "bytes": 1241004,
+   "hash": "754f92667dfa3459"
+  },
+  "gb": {
+   "file": "shards/gb.json.gz",
+   "jobs": 7905,
+   "bytes": 369725,
+   "hash": "cb9523939e5935ef"
+  },
+  "unknown": {
+   "file": "shards/unknown.json.gz",
+   "jobs": 24400,
+   "bytes": 1112601,
+   "hash": "0acaee4df45eb7f1"
+  },
+  "us": {
+   "file": "shards/us.json.gz",
+   "jobs": 164728,
+   "bytes": 6536084,
+   "hash": "50667c77c6dbc8a2"
+  },
+  "world": {
+   "file": "shards/world.json.gz",
+   "jobs": 9440,
+   "bytes": 484850,
+   "hash": "770cdec9246c5331"
+  }
+ },
+ "level": {
+  "i": "Intern",
+  "e": "Entry / Junior",
+  "m": "Mid",
+  "s": "Senior"
+ },
+ "skillsVersion": 224
+}
